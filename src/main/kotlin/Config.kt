@@ -1,4 +1,4 @@
-const val TRUNCATE_AT = 20
+const val TRUNCATE_AT = 23
 
 
 fun greetingText(state: AppStates): String {

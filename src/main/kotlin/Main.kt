@@ -1,4 +1,5 @@
 import java.util.Scanner
+import java.util.concurrent.Future
 
 fun main(args: Array<String>) {
     val scanner = Scanner(System.`in`)
@@ -77,9 +78,13 @@ fun main(args: Array<String>) {
     }
 
     fun showNote() {
-        println(greetingText(stack[stack.size-1]))
-        println(currentNote(currentArchive()).text)
         println()
+        println(greetingText(stack[stack.size-1]))
+        println("================")
+        println(currentNote(currentArchive()).text)
+        println("================")
+        println()
+        Thread.sleep(2000)
         stack.removeAt(stack.lastIndex)
     }
 
