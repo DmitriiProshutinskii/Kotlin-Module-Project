@@ -1,0 +1,9 @@
+enum class AppStates {
+    ARCHIVES_LIST,
+    ARCHIVES_CREATE,
+    NOTES_LIST,
+    NOTES_CREATE,
+    NOTE_REVIEW,
+
+    NOTE_SHOW
+}
